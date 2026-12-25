@@ -116,35 +116,7 @@ Explore All Repositories →
 
 ---
 
-<!-- ===================== GITHUB STATISTICS ===================== -->
 
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yashwanthbandaru64&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashwanthbandaru64&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=yashwanthbandaru64&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
-
-</div>
-
----
-
-<!-- ===================== CONTRIBUTION ACTIVITY ===================== -->
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/409ba5/yashwanthbandaru64" width="95%" alt="GitHub Contribution Calendar" />
-
-</div>
-
----
 
 <!-- ===================== CONNECT ===================== -->
 
